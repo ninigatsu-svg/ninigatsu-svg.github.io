@@ -250,7 +250,7 @@ nav {
 ============================== */
 
 .highlights {
-    background-color: var(--dark-cream);
+    background-color:#F5EBDD;
 
     display: grid;
     grid-template-columns: repeat(3, 1fr);
